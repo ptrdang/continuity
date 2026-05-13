@@ -1,0 +1,17 @@
+[profile]
+name = "recovery-support"
+timezone = "America/Los_Angeles"
+
+[schedule]
+morning_checkin = "09:00"
+evening_checkin = "20:00"
+silence_window_hours = 18
+
+[escalation]
+level1 = "calm-checkin"
+level2 = "peer-support"
+level3 = "grounded-concern"
+level4 = "external-reconnect-suggestion"
+
+[safety]
+autonomous_external_outreach = false

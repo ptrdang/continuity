@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f0e8;
+}
+
+.serif {
+  font-family: var(--font-serif), serif;
+}
+
+.mono {
+  font-family: var(--font-mono), monospace;
+}
+
+.sans {
+  font-family: var(--font-sans), sans-serif;
+}
+
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: radial-gradient(#000 0.5px, transparent 0.5px);
+  background-size: 6px 6px;
+  z-index: 100;
+}
+
+.fire-cursor {
+  width: 34px;
+  height: 34px;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.08s ease;
+  mix-blend-mode: multiply;
+}
+
+.post:hover .post-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
